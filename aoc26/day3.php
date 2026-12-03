@@ -8,9 +8,7 @@ $cnt = 0;
 # Part 1
 for ($i = 0; $i < $len; $i++) {
     for ($j = 0; $j < $len; $j++) {
-        $tile = $lines[$i][$j];
-
-        if ($tile != "#") {
+        if ($lines[$i][$j] != "#") {
             continue;
         }
 
@@ -42,9 +40,7 @@ function in_bounds($size, $x, $y) {
 
 for ($i = 0; $i < $len; $i++) {
     for ($j = 0; $j < $len; $j++) {
-        $tile = $lines[$i][$j];
-
-        if ($tile != "#") {
+        if ($lines[$i][$j] != "#") {
             continue;
         }
 
